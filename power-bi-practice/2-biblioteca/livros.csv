@@ -1,0 +1,11 @@
+id_livro,titulo,id_autor,id_editora,id_genero,ano_publicacao,preco
+1,Dom Casmurro,1,1,1,1899,45.90
+2,Orgulho e Preconceito,2,2,1,1813,39.90
+3,1984,3,2,3,1949,42.00
+4,A Hora da Estrela,4,3,1,1977,35.50
+5,Cem Anos de Solidao,5,4,6,1967,55.00
+6,Harry Potter e a Pedra Filosofal,6,2,4,1997,49.90
+7,O Alquimista,7,5,1,1988,38.00
+8,Assassinato no Expresso Oriente,8,4,5,1934,41.00
+9,A Revolucao dos Bichos,3,2,3,1945,33.00
+10,Perto do Coracao Selvagem,4,3,1,1943,37.50
