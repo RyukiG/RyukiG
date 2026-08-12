@@ -1,0 +1,11 @@
+nome_receita,tipo,tempo_preparo_min,calorias,dificuldade
+Feijoada,Prato Principal,180,550,Media
+Brigadeiro,Sobremesa,20,130,Facil
+Lasanha,Prato Principal,60,420,Media
+Pao de Queijo,Lanche,40,110,Facil
+Moqueca,Prato Principal,50,380,Media
+Pudim,Sobremesa,70,290,Media
+Coxinha,Lanche,90,250,Dificil
+Risoto de Camarao,Prato Principal,45,410,Dificil
+Salada Caesar,Entrada,15,220,Facil
+Torta de Limao,Sobremesa,60,310,Media

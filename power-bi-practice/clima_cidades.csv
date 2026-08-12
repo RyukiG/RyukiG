@@ -1,0 +1,11 @@
+cidade,mes,temperatura_media_c,umidade_pct,chuva_mm
+Sao Paulo,Janeiro,24,78,220
+Rio de Janeiro,Janeiro,28,75,150
+Manaus,Janeiro,27,88,280
+Curitiba,Janeiro,21,80,180
+Recife,Janeiro,27,79,90
+Sao Paulo,Julho,17,70,40
+Rio de Janeiro,Julho,21,68,60
+Manaus,Julho,27,82,90
+Curitiba,Julho,13,82,70
+Recife,Julho,24,84,220
