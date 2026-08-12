@@ -1,0 +1,11 @@
+id_produto,nome_produto,categoria,preco_unitario
+1,Notebook,Eletronicos,3500.00
+2,Mouse,Eletronicos,45.90
+3,Teclado,Eletronicos,89.90
+4,Cadeira Gamer,Moveis,899.00
+5,Mesa Escritorio,Moveis,650.00
+6,Monitor,Eletronicos,1200.00
+7,Fone de Ouvido,Eletronicos,150.00
+8,Luminaria de Mesa,Moveis,120.00
+9,Webcam,Eletronicos,210.00
+10,Mochila,Acessorios,180.00
